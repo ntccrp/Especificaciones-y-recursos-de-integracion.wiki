@@ -37,7 +37,7 @@ Solicitud
 ```
 http://testsee.itc.com.pe/api/cpes/20565282965-01-FF11-00000023-171119
 ```
-Respuesta
+Respuesta (El contenido esta en base64, se tiene que decodificar por el cliente)
 ```
 {
     "NombreArchivo": "20565282965-01-FF11-00000023.XML",
@@ -52,7 +52,7 @@ Solicitud
 ```
 http://testsee.itc.com.pe/api/cpes-cdr/20565282965-01-FF11-00000023-171119
 ```
-Respuesta
+Respuesta (El contenido esta en base64, se tiene que decodificar por el cliente)
 ```
 {
     "NombreArchivo": "20565282965-01-FF11-00000023-R.XML",
@@ -67,7 +67,7 @@ Solicitud
 ```
 http://testsee.itc.com.pe/api/cpes-pdf/20565282965-01-FF11-00000023-171119
 ```
-Respuesta
+Respuesta (El contenido esta en base64, se tiene que decodificar por el cliente)
 ```
 {
     "InformacionEstado": {
